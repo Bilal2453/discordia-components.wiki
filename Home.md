@@ -10,6 +10,7 @@ TODO
 
 ## Topics
 
+- [[the-module]]; Explains the entry point.
 - [[Input-resolution]]; Refer to this anytime you see `-Resolvable` type.
 
 ## New Classes
