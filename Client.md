@@ -1,16 +1,16 @@
-A patched version of the Discordia Client class.
+The Discordia Client class patched to include additional features.
 
-*See Discordia Client for full documentations.
-Only Patched methods and getters are documented here.*
+*This is a patched class.
+For full usage refer to the Discordia Wiki, only patched methods and properities are documented here.*
 
 ## Methods
 
-### waitComponent(msg, type, id, timeout, predicate)
+### waitComponent(msg, typ, id, timeout, predicate)
 
 | Parameter | Type | Optional |
 |-|-|:-:|
 | msg | [[Message]] | ✔ |
-| type | string/number | ✔ |
+| typ | string/number | ✔ |
 | id | Custom-ID-Resolvable | ✔ |
 | timeout | number | ✔ |
 | predicate | function | ✔ |

@@ -1,7 +1,7 @@
-A patched version of the Discordia Message class.
+The Discordia Message class patched to include additional features.
 
-*See Discordia Client for full documentations.
-Only Patched methods and getters are documented here.*
+*This is a patched class.
+For full usage refer to the Discordia Wiki, only patched methods and properities are documented here.*
 
 ## Properties
 
@@ -26,11 +26,11 @@ Equivalent to `Message.channel:sendComponents(content, components)`.
 
 ----
 
-### updateComponents(components, data)
+### updateComponents(comp, data)
 
 | Parameter | Type | Optional |
 |-|-|:-:|
-| components | Components-Resolvable | ✔ |
+| comp | Components-Resolvable | ✔ |
 | data | table | ✔ |
 
 Similar to `Message:update(data)` except `data` is optional and mainly used to modify `components` field of a message.

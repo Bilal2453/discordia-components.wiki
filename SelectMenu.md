@@ -1,7 +1,7 @@
 #### *extends [[Component]]*
 
-Represents a Component of type SelectMenu. SelectMenus are interactive message components
-that offers the user multiple choices form, once one is selected an interactionCreate event is fired.
+Represents a Component of type SelectMenu.
+SelectMenus are interactive message components that offers the user multiple choices form, once one is selected an interactionCreate event is fired.
 
 For accepted `data` table's fields see SelectMenu-Resolvable.
 
@@ -24,7 +24,7 @@ General rules you should follow:
 | actionRow | number | The Action Row this component is using. |
 | disabled | boolean | Whether the current component is disabled or not. |
 | id | string | The component custom_id. Nil for some components such as Link Buttons. |
-| type | number | The component type as. See componentType enumeration for further info. |
+| type | number | The component type. See componentType enumeration for further info. |
 
 ## Methods Inherited From [[Component]]
 
@@ -71,7 +71,7 @@ Returns the value of the provided `property` name.
 Returns a table value of what the raw value Discord would accept is like based on assumptions
 of the current component's field names.
 
-User should never need to use this. Only documented for advanced users.
+By design, user should never need to use this method.
 
 *This method only operates on data in memory.*
 
@@ -89,7 +89,7 @@ User should never need to use this. Only documented for advanced users.
 Sets the provided field(s) value. If `property` is a table, `value` is ignored;
 the key of an entry is treated as the field name, and its value is the field's value.
 Otherwise if `property` is a string, `value` is required.
-Keep in mind this does not bypass validation rules.
+Keep in mind this will validate the inputs and error if not valid.
 
 *This method only operates on data in memory.*
 
@@ -141,8 +141,8 @@ Returns self.
 | default | boolean | ✔ |
 | emoji | Emoji-Resolvable | ✔ |
 
-Creates a new option in the menu with the provided values. If `label` is a table
-you should pass rest of parameters as fields in that table, the only required fields are `label` and `value`.
+Creates a new option in the menu with the provided values.
+If `label` is a table you should pass rest of parameters as fields in that table, the only required fields are `label` and `value`.
 
 Returns self.
 

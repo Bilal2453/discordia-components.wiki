@@ -1,8 +1,8 @@
 # The Wiki
 
-discordia-components is a [Discordia](https://github.com/SinisterRectus/Discordia/) 2.x extension that when required, it injects and patches some classes which in turn provide you the capabilities of creating [Message Components](https://discord.com/developers/docs/interactions/message-components), such as buttons and select menus. This extension depends on yet another extension [discordia-interactions](https://github.com/Bilal2453/discordia-interactions) which offers enables receiving and sending [Interactions](https://discord.com/developers/docs/interactions/receiving-and-responding), so whenever you encounter an `Interaction` object, that's where you should look for its documentations.
+discordia-components is a [Discordia](https://github.com/SinisterRectus/Discordia/) 2.x extension/plugin aiming at making the use of [Message Components](https://discord.com/developers/docs/interactions/message-components) possible and user-friendly; Message components include buttons and select menus.
 
-Here you will see various tutorials and documentations about everything you need.
+This is made possible through the usage of [discordia-interactions](https://github.com/Bilal2453/discordia-interactions) extension which makes receiving and sending [Discord Interactions](https://discord.com/developers/docs/interactions/receiving-and-responding) possible, so whenever you encounter an `Interaction` object, that's where you should look for the documentation.
 
 ## Tutorials
 
@@ -10,15 +10,15 @@ TODO
 
 ## Topics
 
-- [[the-module]]; Explains the entry point.
+- [[the-module]]; Explains how the module work and the general usage of it.
 - [[Input-resolution]]; Refer to this anytime you see `-Resolvable` type.
 
 ## New Classes
 
-- [[Components]] (the builder)
-- [[Component]] (abstract class)
+- [[Components]]
 - [[Button]]
 - [[SelectMenu]]
+- [[Component]]
 
 ## Patched Classes
 
@@ -28,4 +28,4 @@ TODO
 
 ## New Events
 
-None. Only used event is `interactionCreate` provided by [discordia-interactions](https://github.com/Bilal2453/discordia-interactions). You can also use `client:waitFor()` as a shortcut.
+None. Only used event is `interactionCreate` provided by [discordia-interactions](https://github.com/Bilal2453/discordia-interactions). You can also use `client:waitComponent()` as a shortcut.

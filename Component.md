@@ -9,7 +9,7 @@ Represents any Message Component, all other components classes should inherit fr
 | actionRow | number | The Action Row this component is using. |
 | disabled | boolean | Whether the current component is disabled or not. |
 | id | string | The component custom_id. Nil for some components such as Link Buttons. |
-| type | number | The component type as. See componentType enumeration for further info. |
+| type | number | The component type. See componentType enumeration for further info. |
 
 ## Methods
 
@@ -56,7 +56,7 @@ Returns the value of the provided `property` name.
 Returns a table value of what the raw value Discord would accept is like based on assumptions
 of the current component's field names.
 
-User should never need to use this. Only documented for advanced users.
+By design, user should never need to use this method.
 
 *This method only operates on data in memory.*
 
@@ -74,7 +74,7 @@ User should never need to use this. Only documented for advanced users.
 Sets the provided field(s) value. If `property` is a table, `value` is ignored;
 the key of an entry is treated as the field name, and its value is the field's value.
 Otherwise if `property` is a string, `value` is required.
-Keep in mind this does not bypass validation rules.
+Keep in mind this will validate the inputs and error if not valid.
 
 *This method only operates on data in memory.*
 

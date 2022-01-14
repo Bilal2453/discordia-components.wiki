@@ -18,23 +18,6 @@ This is the entry point of this library and what this whole thing is about, that
 
 ## Methods
 
-### SelectMenu(data)
-
-| Parameter | Type |
-|-|-|
-| data | SelectMenu-Resolvable/Custom-ID-Resolvable |
-
-Constructs a new SelectMenu object with the initial provided data; if `data` is a string
-it is treated as if it were the `id` field.
-
-Returns self.
-
-*This method only operates on data in memory.*
-
-**Returns:** [[Components]]
-
-----
-
 ### button(data, actionRow)
 
 | Parameter | Type | Optional |
@@ -58,7 +41,7 @@ Returns self.
 Returns a table value of what the raw value Discord would accept is like based on assumptions
 of the current components.
 
-User should never need to use this. Only documented for advanced users.
+By design, user should never need to use this method.
 
 *This method only operates on data in memory.*
 
@@ -68,7 +51,7 @@ User should never need to use this. Only documented for advanced users.
 
 ### removeAllComponents()
 
-Removes all stored components, and clears all caches.
+Removes all components attached to this instance and reset its cache.
 
 Returns self.
 
@@ -86,11 +69,11 @@ Returns self.
 
 Removes a previously constructed Button object with the custom_id of `id`.
 
-Returns self.
+Returns self and the removed Button.
 
 *This method only operates on data in memory.*
 
-**Returns:** [[Components]]
+**Returns:** [[Components]], [[Button]]
 
 ----
 
@@ -101,6 +84,23 @@ Returns self.
 | id | string |
 
 Removes a previously constructed SelectMenu object with the custom_id of `id`.
+
+Returns self and the removed [[SelectMenu]] object.
+
+*This method only operates on data in memory.*
+
+**Returns:** [[Components]], [[SelectMenu]]
+
+----
+
+### selectMenu(data)
+
+| Parameter | Type |
+|-|-|
+| data | SelectMenu-Resolvable/Custom-ID-Resolvable |
+
+Constructs a new SelectMenu object with the initial provided data; if `data` is a string
+it is treated as if it were the `id` field.
 
 Returns self.
 
