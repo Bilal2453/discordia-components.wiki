@@ -136,7 +136,7 @@ Returns self.
 | Parameter | Type | Optional |
 |-|-|:-:|
 | label | table/string |  |
-| value | string | ✔ |
+| value | string |  |
 | description | string | ✔ |
 | default | boolean | ✔ |
 | emoji | Emoji-Resolvable | ✔ |

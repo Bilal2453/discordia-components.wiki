@@ -30,12 +30,12 @@ Equivalent to `Message.channel:sendComponents(content, components)`.
 
 | Parameter | Type | Optional |
 |-|-|:-:|
-| comp | Components-Resolvable | ✔ |
+| comp | Components-Resolvable/boolean | ✔ |
 | data | table | ✔ |
 
 Similar to `Message:update(data)` except `data` is optional and mainly used to modify `components` field of a message.
-If `components` is set to falsy, all components on that message will be removed.
-`data` may be optionally supplied to override more fields such as `content`, `embed`, etc.
+If `components` is false/nil, all components on that message will be removed.
+`data` may optionally be supplied to override other fields such as `content`, `embed`, etc.
 
 Returns the modified version of the Message.
 
