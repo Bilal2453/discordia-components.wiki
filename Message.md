@@ -13,10 +13,10 @@ For full usage refer to the Discordia Wiki, only patched methods and properities
 
 ### replyComponents(content, components)
 
-| Parameter | Type |
-|-|-|
-| content | string/table |
-| components | Components-Resolvable/table |
+| Parameter | Type | Optional |
+|-|-|:-:|
+| content | string/table |  |
+| components | Components-Resolvable/table | ✔ |
 
 Equivalent to `Message.channel:sendComponents(content, components)`.
 
@@ -26,22 +26,35 @@ Equivalent to `Message.channel:sendComponents(content, components)`.
 
 ----
 
-### updateComponents(comp, data)
+### setComponents(components)
 
 | Parameter | Type | Optional |
 |-|-|:-:|
-| comp | Components-Resolvable/boolean | ✔ |
-| data | table | ✔ |
+| components | Components-Resolvable/boolean | ✔ |
 
-Similar to `Message:update(data)` except `data` is optional and mainly used to modify `components` field of a message.
-If `components` is false/nil, all components on that message will be removed.
-`data` may optionally be supplied to override other fields such as `content`, `embed`, etc.
+Sets the message's components.
+If `components` is false or nil, the message's components are removed.
 
-Returns the modified version of the Message.
+Returns `true` on success, otherwise `nil, err`.
+
+**Returns:** boolean
+
+----
+
+### update(data)
+
+| Parameter | Type |
+|-|-|
+| data | table |
+
+Sets multiple properties of the message at the same time. Identical to the one in Discordia;
+except supported fields are `content`, `embed` and `components`.
+
+Returns `true` on success, otherwise `nil, err`.
 
 *This method always makes an HTTP request.*
 
-**Returns:** [[Message]]
+**Returns:** boolean
 
 ----
 
@@ -54,7 +67,7 @@ Returns the modified version of the Message.
 | timeout | number | ✔ |
 | predicate | function | ✔ |
 
-Equivalent to `self.client:waitComponent(self, ...)`.
+Equivalent to `Message.client:waitComponent(Message, ...)`.
 
 **Returns:** boolean, ...
 
