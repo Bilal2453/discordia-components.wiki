@@ -4,6 +4,10 @@ discordia-components is a [Discordia](https://github.com/SinisterRectus/Discordi
 
 This is made possible through the usage of [discordia-interactions](https://github.com/Bilal2453/discordia-interactions) extension which makes receiving and sending [Discord Interactions](https://discord.com/developers/docs/interactions/receiving-and-responding) possible, so whenever you encounter an `Interaction` object, that's where you should look for the documentation.
 
+## Examples
+
+You can look at some examples over [the examples directory](https://github.com/Bilal2453/discordia-components/tree/main/examples).
+
 ## Tutorials
 
 TODO
