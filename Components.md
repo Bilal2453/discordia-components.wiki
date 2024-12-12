@@ -1,4 +1,4 @@
-Represents a set of Component objects, offering an interface to control, modify, and retrieve Components easily.
+Represents a set of Component objects, offering an interface to control, modify, and retrieve Message Components easily.
 This is the entry point of this library and what this whole thing is about, that is, the builder.
 
 ## Constructor
@@ -27,31 +27,6 @@ This is the entry point of this library and what this whole thing is about, that
 
 Constructs a new Button object with the initial provided data; if `data` is a string it is treated
 as if it were the `id` field. `actionRow` is an optional number of which Action Row this Button should go into.
-
-Returns self.
-
-*This method only operates on data in memory.*
-
-**Returns:** [[Components]]
-
-----
-
-### raw()
-
-Returns a table value of what the raw value Discord would accept is like based on assumptions
-of the current components.
-
-By design, user should never need to use this method.
-
-*This method only operates on data in memory.*
-
-**Returns:** table
-
-----
-
-### removeAllComponents()
-
-Removes all components attached to this instance and reset its cache.
 
 Returns self.
 
