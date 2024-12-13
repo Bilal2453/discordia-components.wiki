@@ -13,12 +13,7 @@ General rules you should follow:
 
 ## Constructor
 
-### Button(data, actionRow)
-
-| Parameter | Type | Optional |
-|-|-|:-:|
-| data | Button-Resolvable |  |
-| actionRow | number | ✔ |
+### Button()
 
 ## Properties Inherited From [[Component]]
 
