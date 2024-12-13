@@ -1,3 +1,5 @@
+#### *extends [[ComponentsContainer]]*
+
 Represents a set of Component objects, offering an interface to control, modify, and retrieve Message Components easily.
 This is the entry point of this library and what this whole thing is about, that is, the builder.
 
@@ -15,6 +17,28 @@ This is the entry point of this library and what this whole thing is about, that
 |-|-|-|
 | buttons | ArrayIterable | A cache of all constructed Button objects in this instance. |
 | selectMenus | ArrayIterable | A cache of all constructed SelectMenu objects in this instance. |
+
+## Methods Inherited From [[ComponentsContainer]]
+
+### raw()
+
+Returns a table of the raw components data the Discord API expects.
+User should never need to use this method.
+You are likely doing something wrong if you are using it directly.
+
+**Returns:** table
+
+----
+
+### removeAllComponents()
+
+Removes all components attached to this instance and reset its cache.
+
+Returns self.
+
+**Returns:** [[Components]]
+
+----
 
 ## Methods
 
