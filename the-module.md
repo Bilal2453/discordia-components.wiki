@@ -165,7 +165,7 @@ end)
 
 -- Listen to all interactions, including commands and components
 client:on("interactionCreate", function(intr)
-  if intr.type == discordia.enums.componentType.button then -- is it a button?
+  if intr.data.component_type == discordia.enums.componentType.button then -- is it a button?
     if intr.data.custom_id == "some_button_id" then -- is it the button we want?
       intr:replyDeferred(true) -- show an ephemeral progress to the user while we do stuff
       local success, err = intr.member:addRole("ID")
